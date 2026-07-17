@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS align-items Property</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:navy;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.demo{
+    margin-bottom:40px;
+}
+
+.demo h2{
+    text-align:center;
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+.code{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.container{
+    width:700px;
+    height:250px;
+    margin:auto;
+    border:3px solid black;
+    display:flex;
+    background:white;
+}
+
+/* Box Style */
+
+.box{
+    width:100px;
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Individual Box Colors */
+
+.box1{
+    background:red;
+}
+
+.box2{
+    background:blue;
+}
+
+.box3{
+    background:green;
+}
+
+.box4{
+    background:orange;
+}
+
+.box5{
+    background:purple;
+}
+
+/* align-items Values */
+
+.stretch{
+    align-items:stretch;
+}
+
+.flexstart{
+    align-items:flex-start;
+}
+
+.flexend{
+    align-items:flex-end;
+}
+
+.center{
+    align-items:center;
+}
+
+.baseline{
+    align-items:baseline;
+}
+
+.note{
+    width:900px;
+    margin:auto;
+    font-size:18px;
+    line-height:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>CSS align-items Property</h1>
+
+<p>
+The <strong>align-items</strong> property aligns flex items along the <strong>cross axis (vertical axis)</strong>.
+It works inside a flex container.
+</p>
+
+<!-- stretch -->
+
+<div class="demo">
+
+<h2>1. align-items: stretch (Default)</h2>
+
+<div class="code">
+align-items: stretch;
+</div>
+
+<div class="container stretch">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- flex-start -->
+
+<div class="demo">
+
+<h2>2. align-items: flex-start</h2>
+
+<div class="code">
+align-items: flex-start;
+</div>
+
+<div class="container flexstart">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- flex-end -->
+
+<div class="demo">
+
+<h2>3. align-items: flex-end</h2>
+
+<div class="code">
+align-items: flex-end;
+</div>
+
+<div class="container flexend">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- center -->
+
+<div class="demo">
+
+<h2>4. align-items: center</h2>
+
+<div class="code">
+align-items: center;
+</div>
+
+<div class="container center">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- baseline -->
+
+<div class="demo">
+
+<h2>5. align-items: baseline</h2>
+
+<div class="code">
+align-items: baseline;
+</div>
+
+<div class="container baseline">
+
+<div class="box box1" style="font-size:18px;">A</div>
+<div class="box box2" style="font-size:30px;">B</div>
+<div class="box box3" style="font-size:45px;">C</div>
+<div class="box box4" style="font-size:24px;">D</div>
+<div class="box box5" style="font-size:36px;">E</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<br>
+
+<div class="note">
+
+<h2>Important Notes</h2>
+
+<ul>
+
+<li><b>align-items</b> aligns flex items along the <b>cross axis (vertical axis)</b>.</li>
+
+<li>It works only when the container has <b>display: flex;</b>.</li>
+
+<li>The default value is <b>stretch</b>.</li>
+
+<li><b>stretch</b> makes items stretch to fill the container's height (only if the items do not have a fixed height).</li>
+
+<li><b>baseline</b> aligns items according to the text baseline.</li>
+
+<li>To align items horizontally, use <b>justify-content</b>.</li>
+
+</ul>
+
+</div>
+
+</body>
+</html>

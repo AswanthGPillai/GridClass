@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS justify-content Property</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:navy;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.demo{
+    margin-bottom:40px;
+}
+
+.demo h2{
+    text-align:center;
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+.code{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.container{
+    width:700px;
+    height:120px;
+    margin:auto;
+    border:3px solid black;
+    display:flex;
+    background:white;
+}
+
+/* Box Style */
+
+.box{
+    width:100px;
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Individual Box Colors */
+
+.box1{
+    background:red;
+}
+
+.box2{
+    background:blue;
+}
+
+.box3{
+    background:green;
+}
+
+.box4{
+    background:orange;
+}
+
+.box5{
+    background:purple;
+}
+
+/* justify-content Values */
+
+.flexstart{
+    justify-content:flex-start;
+}
+
+.flexend{
+    justify-content:flex-end;
+}
+
+.center{
+    justify-content:center;
+}
+
+.spacebetween{
+    justify-content:space-between;
+}
+
+.spacearound{
+    justify-content:space-around;
+}
+
+.spaceevenly{
+    justify-content:space-evenly;
+}
+
+.note{
+    width:900px;
+    margin:auto;
+    font-size:18px;
+    line-height:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>CSS justify-content Property</h1>
+
+<p>
+The <strong>justify-content</strong> property aligns flex items along the <strong>main axis (horizontal axis)</strong>.
+It works inside a flex container.
+</p>
+
+<!-- flex-start -->
+
+<div class="demo">
+
+<h2>1. justify-content: flex-start (Default)</h2>
+
+<div class="code">
+justify-content: flex-start;
+</div>
+
+<div class="container flexstart">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- flex-end -->
+
+<div class="demo">
+
+<h2>2. justify-content: flex-end</h2>
+
+<div class="code">
+justify-content: flex-end;
+</div>
+
+<div class="container flexend">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- center -->
+
+<div class="demo">
+
+<h2>3. justify-content: center</h2>
+
+<div class="code">
+justify-content: center;
+</div>
+
+<div class="container center">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- space-between -->
+
+<div class="demo">
+
+<h2>4. justify-content: space-between</h2>
+
+<div class="code">
+justify-content: space-between;
+</div>
+
+<div class="container spacebetween">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- space-around -->
+
+<div class="demo">
+
+<h2>5. justify-content: space-around</h2>
+
+<div class="code">
+justify-content: space-around;
+</div>
+
+<div class="container spacearound">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<!-- space-evenly -->
+
+<div class="demo">
+
+<h2>6. justify-content: space-evenly</h2>
+
+<div class="code">
+justify-content: space-evenly;
+</div>
+
+<div class="container spaceevenly">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<br>
+
+<div class="note">
+
+<h2>Important Notes</h2>
+
+<ul>
+
+<li><b>justify-content</b> aligns flex items along the <b>main axis (horizontal axis)</b>.</li>
+
+<li>It works only when the container has <b>display: flex;</b>.</li>
+
+<li>It controls the spacing and alignment of all flex items.</li>
+
+<li>The default value is <b>flex-start</b>.</li>
+
+<li>To align items vertically, use <b>align-items</b>.</li>
+
+</ul>
+
+</div>
+
+</body>
+</html>

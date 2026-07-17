@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS align-content Property</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:navy;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.demo{
+    margin-bottom:40px;
+}
+
+.demo h2{
+    text-align:center;
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+.code{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.container{
+    width:600px;
+    height:250px;
+    margin:auto;
+    border:3px solid black;
+    display:flex;
+    flex-wrap:wrap;
+    background:white;
+}
+
+/* Box Style */
+
+.box{
+    width:120px;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Individual Box Colors */
+
+.box1{
+    background:red;
+}
+
+.box2{
+    background:blue;
+}
+
+.box3{
+    background:green;
+}
+
+.box4{
+    background:orange;
+}
+
+.box5{
+    background:purple;
+}
+
+.box6{
+    background:brown;
+}
+
+/* align-content Values */
+
+.stretch{
+    align-content:stretch;
+}
+
+.flexstart{
+    align-content:flex-start;
+}
+
+.flexend{
+    align-content:flex-end;
+}
+
+.center{
+    align-content:center;
+}
+
+.spacebetween{
+    align-content:space-between;
+}
+
+.spacearound{
+    align-content:space-around;
+}
+
+.spaceevenly{
+    align-content:space-evenly;
+}
+
+.note{
+    width:900px;
+    margin:auto;
+    font-size:18px;
+    line-height:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>CSS align-content Property</h1>
+
+<p>
+The <strong>align-content</strong> property aligns multiple rows of flex items inside a flex container.
+It works only when <strong>flex-wrap: wrap;</strong> is used.
+</p>
+
+<!-- stretch -->
+
+<div class="demo">
+
+<h2>1. align-content: stretch (Default)</h2>
+
+<div class="code">
+align-content: stretch;
+</div>
+
+<div class="container stretch">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- flex-start -->
+
+<div class="demo">
+
+<h2>2. align-content: flex-start</h2>
+
+<div class="code">
+align-content: flex-start;
+</div>
+
+<div class="container flexstart">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- flex-end -->
+
+<div class="demo">
+
+<h2>3. align-content: flex-end</h2>
+
+<div class="code">
+align-content: flex-end;
+</div>
+
+<div class="container flexend">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- center -->
+
+<div class="demo">
+
+<h2>4. align-content: center</h2>
+
+<div class="code">
+align-content: center;
+</div>
+
+<div class="container center">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- space-between -->
+
+<div class="demo">
+
+<h2>5. align-content: space-between</h2>
+
+<div class="code">
+align-content: space-between;
+</div>
+
+<div class="container spacebetween">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- space-around -->
+
+<div class="demo">
+
+<h2>6. align-content: space-around</h2>
+
+<div class="code">
+align-content: space-around;
+</div>
+
+<div class="container spacearound">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<!-- space-evenly -->
+
+<div class="demo">
+
+<h2>7. align-content: space-evenly</h2>
+
+<div class="code">
+align-content: space-evenly;
+</div>
+
+<div class="container spaceevenly">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<br>
+
+<div class="note">
+
+<h2>Important Notes</h2>
+
+<ul>
+
+<li><b>align-content</b> works only when <b>flex-wrap: wrap;</b> is used.</li>
+
+<li>There must be <b>multiple rows</b> of flex items.</li>
+
+<li>The container should have extra height to see the effect.</li>
+
+<li>If there is only one row, <b>align-content</b> will not work.</li>
+
+<li>To align items within a row, use <b>align-items</b>.</li>
+
+</ul>
+
+</div>
+
+</body>
+</html>

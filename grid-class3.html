@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>grid-template-areas Example</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    padding:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 2fr 1fr;
+    grid-template-rows:70px 200px 70px;
+    gap:10px;
+
+    grid-template-areas:
+        "header header header"
+        "sidebar content ads"
+        "footer footer footer";
+}
+
+.box{
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:20px;
+}
+
+.header{
+    grid-area:header;
+    background:steelblue;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background:green;
+}
+
+.content{
+    grid-area:content;
+    background:orange;
+}
+
+.ads{
+    grid-area:ads;
+    background:purple;
+}
+
+.footer{
+    grid-area:footer;
+    background:crimson;
+}
+</style>
+
+</head>
+<body>
+
+<h2>CSS Grid - grid-template-areas</h2>
+
+<p><strong>CSS:</strong></p>
+
+<pre>
+grid-template-areas:
+"header header header"
+"sidebar content ads"
+"footer footer footer";
+</pre>
+
+<div class="container">
+
+<div class="box header">Header</div>
+
+<div class="box sidebar">Sidebar</div>
+
+<div class="box content">Content</div>
+
+<div class="box ads">Ads</div>
+
+<div class="box footer">Footer</div>
+
+</div>
+
+<h3>HTML</h3>
+
+<pre>
+&lt;div class="container"&gt;
+    &lt;div class="header"&gt;Header&lt;/div&gt;
+    &lt;div class="sidebar"&gt;Sidebar&lt;/div&gt;
+    &lt;div class="content"&gt;Content&lt;/div&gt;
+    &lt;div class="ads"&gt;Ads&lt;/div&gt;
+    &lt;div class="footer"&gt;Footer&lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<h3>Explanation</h3>
+
+<ul>
+    <li><b>grid-template-areas</b> gives names to different sections of the grid.</li>
+    <li>Each item is connected to a named area using <b>grid-area</b>.</li>
+    <li>The repeated word <b>header</b> makes it span all three columns.</li>
+    <li>The repeated word <b>footer</b> also spans all three columns.</li>
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout - Classroom Demo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .demo {
+            margin-bottom: 50px;
+        }
+
+        .demo h2 {
+            text-align: center;
+            color: darkblue;
+            margin-bottom: 10px;
+        }
+
+        .code {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: darkred;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 18px;
+            line-height: 30px;
+            margin-bottom: 15px;
+        }
+
+        /* Grid Container */
+
+        .container {
+            width: 700px;
+            margin: auto;
+            border: 3px solid black;
+            background: white;
+            padding: 10px;
+        }
+
+        /* Grid Items */
+
+        .box {
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .box1 {
+            background: red;
+        }
+
+        .box2 {
+            background: blue;
+        }
+
+        .box3 {
+            background: green;
+        }
+
+        .box4 {
+            background: orange;
+        }
+
+        .box5 {
+            background: purple;
+        }
+
+        .box6 {
+            background: brown;
+        }
+
+        .box7 {
+            background: teal;
+        }
+
+        .box8 {
+            background: deeppink;
+        }
+
+        .box9 {
+            background: gray;
+        }
+
+        /* Grid Classes */
+
+        .grid-display {
+            display: grid;
+            grid-template-columns: 200px 200px 200px;
+            gap: 10px;
+        }
+
+        .grid-fixed {
+            display: grid;
+            grid-template-columns: 200px 200px 200px;
+            gap: 10px;
+        }
+
+        .grid-fr {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+
+        .grid-different {
+            display: grid;
+            grid-template-columns: 150px 300px 150px;
+            gap: 10px;
+        }
+
+        .grid-repeat {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .grid-gap {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .grid-four {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        /* Notes */
+
+        .note {
+            width: 900px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 32px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>CSS Grid Layout</h1>
+
+    <p class="intro">
+        CSS Grid is a two-dimensional layout system that arranges elements into rows and columns.
+        It makes designing web page layouts easy and flexible.
+    </p>
+
+    <!-- Example 1 -->
+
+    <div class="demo">
+
+        <h2>1. display: grid;</h2>
+
+        <div class="code">
+            display: grid;
+        </div>
+
+        <p class="description">
+            The <b>display: grid;</b> property converts a normal HTML element into a Grid Container.
+            All direct child elements automatically become Grid Items.
+        </p>
+
+        <div class="container grid-display">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 2 -->
+
+    <div class="demo">
+
+        <h2>2. grid-template-columns (Fixed Width)</h2>
+
+        <div class="code">
+            grid-template-columns: 200px 200px 200px;
+        </div>
+
+        <p class="description">
+            This property defines the number and width of columns.
+            Here, three columns are created and each column has a fixed width of <b>200px</b>.
+        </p>
+
+        <div class="container grid-fixed">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 3 -->
+
+    <div class="demo">
+
+        <h2>3. Equal Width Columns using fr</h2>
+
+        <div class="code">
+            grid-template-columns: 1fr 1fr 1fr;
+        </div>
+
+        <p class="description">
+            The <b>fr</b> means <b>Fraction</b>.
+            It divides the available space equally among the columns.
+            Since every column is <b>1fr</b>, all three columns have equal width.
+        </p>
+
+        <div class="container grid-fr">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 4 -->
+
+    <div class="demo">
+
+        <h2>4. Different Column Sizes</h2>
+
+        <div class="code">
+            grid-template-columns: 150px 300px 150px;
+        </div>
+
+        <p class="description">
+            Columns can have different widths.
+            Here, the middle column is wider than the first and third columns.
+        </p>
+
+        <div class="container grid-different">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 5 -->
+
+    <div class="demo">
+
+        <h2>5. repeat() Function</h2>
+
+        <div class="code">
+            grid-template-columns: repeat(3,1fr);
+        </div>
+
+        <p class="description">
+            The <b>repeat()</b> function is a shortcut for writing repeated values.
+            Instead of writing <b>1fr 1fr 1fr</b>, we write <b>repeat(3,1fr)</b>.
+        </p>
+
+        <div class="container grid-repeat">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 6 -->
+
+    <div class="demo">
+
+        <h2>6. gap Property</h2>
+
+        <div class="code">
+            gap: 25px;
+        </div>
+
+        <p class="description">
+            The <b>gap</b> property adds space between rows and columns.
+            It helps make the grid layout cleaner and easier to read.
+        </p>
+
+        <div class="container grid-gap">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+
+        </div>
+
+    </div>
+
+    <!-- Example 7 -->
+
+    <div class="demo">
+
+        <h2>7. Four Equal Columns</h2>
+
+        <div class="code">
+            grid-template-columns: repeat(4,1fr);
+        </div>
+
+        <p class="description">
+            The container is divided into four equal columns.
+            Since there are nine grid items, the remaining items automatically move to the next row.
+        </p>
+
+        <div class="container grid-four">
+
+            <div class="box box1">1</div>
+            <div class="box box2">2</div>
+            <div class="box box3">3</div>
+            <div class="box box4">4</div>
+            <div class="box box5">5</div>
+            <div class="box box6">6</div>
+            <div class="box box7">7</div>
+            <div class="box box8">8</div>
+            <div class="box box9">9</div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <br>
+
+    <div class="note">
+
+        <h2>Important Notes</h2>
+
+        <ul>
+
+            <li><b>display: grid;</b> converts an element into a Grid Container.</li>
+
+            <li><b>grid-template-columns</b> defines the number and width of columns.</li>
+
+            <li><b>fr</b> stands for <b>Fraction</b> and divides available space equally.</li>
+
+            <li><b>repeat()</b> is a shortcut for repeating the same value multiple times.</li>
+
+            <li><b>gap</b> creates spacing between rows and columns.</li>
+
+            <li>Grid automatically creates new rows when the current row is full.</li>
+
+            <li>CSS Grid is a <b>two-dimensional</b> layout system because it controls both rows and columns.</li>
+
+        </ul>
+
+    </div>
+
+</body>
+
+</html>

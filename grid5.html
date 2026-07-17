@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Areas</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .grid-container{
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-areas:
+                "header header"
+                "sidebar content"
+                "footer footer";
+
+            gap: 10px;
+            padding: 10px;
+            background-color: #2196F3;
+            min-height: 100vh;
+        }
+
+        .grid-container > div{
+            background-color: rgba(255,255,255,0.8);
+            padding: 20px;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .header{
+            grid-area: header;
+        }
+
+        .sidebar{
+            grid-area: sidebar;
+        }
+
+        .content{
+            grid-area: content;
+        }
+
+        .footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="content">Main Content</div>
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>
